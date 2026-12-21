@@ -64,5 +64,97 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Shippabo is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Shippabo provides a cloud‑based logistics platform that helps businesses transform their supply chain operations into a strategic value center. By integrating real‑time shipment tracking, predictive analytics, and automated workflow orchestration, Shippabo enables companies to gain visibility across all stages of freight movement, reduce delays, and optimize costs. The solution supports multi‑modal transport, offers customizable dashboards for stakeholders, and includes APIs for order creation, status updates, carrier management, and analytics reporting. Shippabo’s mission is to empower enterprises to make data‑driven decisions that improve efficiency, customer satisfaction, and overall supply‑chain resilience.
+
+**Areas:** Logistics · Supply Chain · API Platform · Real-time Tracking · Analytics
+
+## Shippabo on APIs.io
+
+Everything profiled for Shippabo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/shippabo/](https://apis.io/providers/shippabo/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Shippabo API](https://apis.io/apis/shippabo/shippabo-api/) — Shippabo API provides endpoints for shipment management, tracking, and logistics operations as documented in the developer reference.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Shippabo Domain Security](https://apis.io/security/shippabo/shippabo-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.shippabo.com)
+- [Documentation](https://docs.shippabo.com/)
+- [Getting started](https://help.shippabo.com/en_US/general/how-long-does-onboarding-take)
+- [API reference](https://docs.shippabo.com/reference/queries/shipment/)
+- [Support](https://help.shippabo.com/)
+- [Changelog](https://docs.shippabo.com/changelog/)
+- [Terms of service](https://www.shippabo.com/terms)
+- [Privacy policy](https://www.shippabo.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 16.5** — emerging · rubric 0.30.0 · scored 2026-12-21
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 33.3 |
+| Access clarity | 17.0 |
+
+**Agent readiness 3.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/shippabo/](https://apis.io/providers/shippabo/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Shippabo: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/shippabo/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
